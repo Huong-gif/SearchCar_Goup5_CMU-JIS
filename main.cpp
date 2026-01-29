@@ -2,8 +2,14 @@
 #include "program_header.h"
 using namespace std;
 
+
+
 int main()
 {
-    cout << "Hello world!" << endl;
+    QuanLyXe ql;
+    ql.khoiTaoDuLieu();
+    ql.menu();
     return 0;
+
+
 }

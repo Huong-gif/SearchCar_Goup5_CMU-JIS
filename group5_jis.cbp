@@ -20,7 +20,13 @@
 			<Add option="-Wall" />
 			<Add option="-fexceptions" />
 		</Compiler>
+		<Unit filename="Class.cpp" />
 		<Unit filename="main.cpp" />
+		<Unit filename="program_header.h" />
+		<Unit filename="sieuXe.cpp" />
+		<Unit filename="xePhoThong.cpp" />
+		<Unit filename="xeSang.cpp" />
+		<Unit filename="xeSieuSang.cpp" />
 		<Extensions />
 	</Project>
 </CodeBlocks_project_file>

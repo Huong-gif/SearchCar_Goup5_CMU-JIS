@@ -1,0 +1,23 @@
+# depslib dependency file v1.0
+1769704068 source:c:\users\administrator\desktop\huong\cmu\group 5 jis\program\group5_jis\main.cpp
+	<iostream>
+	"program_header.h"
+
+1769704054 c:\users\administrator\desktop\huong\cmu\group 5 jis\program\group5_jis\program_header.h
+	<bits/stdc++.h>
+
+1769701946 source:c:\users\administrator\desktop\huong\cmu\group 5 jis\program\group5_jis\xesang.cpp
+	"program_header.h"
+
+1769702020 source:c:\users\administrator\desktop\huong\cmu\group 5 jis\program\group5_jis\sieuxe.cpp
+	"program_header.h"
+
+1769702020 source:c:\users\administrator\desktop\huong\cmu\group 5 jis\program\group5_jis\xephothong.cpp
+	"program_header.h"
+
+1769702020 source:c:\users\administrator\desktop\huong\cmu\group 5 jis\program\group5_jis\xesieusang.cpp
+	"program_header.h"
+
+1769704127 source:c:\users\administrator\desktop\huong\cmu\group 5 jis\program\group5_jis\class.cpp
+	"program_header.h"
+
